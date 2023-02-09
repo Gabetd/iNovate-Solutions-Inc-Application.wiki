@@ -11,3 +11,5 @@ Welcome to the iNovate-Solutions-Inc-Application wiki!
 ![image](https://user-images.githubusercontent.com/105088469/217942999-29dbc5c6-d2fb-4fc4-9ba1-b8ea615d234f.png)
 
 ## Combined Two 
+![image](https://user-images.githubusercontent.com/105088469/217951322-0f6a1470-468d-4791-987a-132b05b77b2e.png)
+![image](https://user-images.githubusercontent.com/105088469/217951435-8559633a-ecc5-4a06-9e78-4173a1a39529.png)
